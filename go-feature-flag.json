@@ -1,26 +1,26 @@
 {
-    "version": "1.60.0",
+    "version": "1.61.0",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.60.0/go-feature-flag_1.60.0_Windows_i386.tar.gz",
+            "url": "https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.61.0/go-feature-flag_1.61.0_Windows_i386.tar.gz",
             "bin": [
                 "go-feature-flag.exe"
             ],
-            "hash": "dab0f9eadff0dabd3b071bcdfa66b296a87b80b6fccdfa79c58a99e2fcbd0737"
+            "hash": "cdbf0b5b95ee48701da855a9f8aeb2a4c971c95fef10776f7b6dedc0e70f047a"
         },
         "64bit": {
-            "url": "https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.60.0/go-feature-flag_1.60.0_Windows_x86_64.tar.gz",
+            "url": "https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.61.0/go-feature-flag_1.61.0_Windows_x86_64.tar.gz",
             "bin": [
                 "go-feature-flag.exe"
             ],
-            "hash": "7b29b2d7c52a2a6449ab0e3ea0b056e675bbe0aa647dc927001e9799a1f9ca33"
+            "hash": "2d6ce95d42b71be8ed07580cc76d74b0109fb8504a6344be63e2444b07145e1d"
         },
         "arm64": {
-            "url": "https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.60.0/go-feature-flag_1.60.0_Windows_arm64.tar.gz",
+            "url": "https://github.com/thomaspoignant/go-feature-flag/releases/download/v1.61.0/go-feature-flag_1.61.0_Windows_arm64.tar.gz",
             "bin": [
                 "go-feature-flag.exe"
             ],
-            "hash": "808f7bd783a78f9e11200b23e806be18aa5b30dfd113811b49cc925313054b4b"
+            "hash": "bdc96800b3540a1f078c128a7ddea6fed34e775d3798f4bcea39d720b9caab76"
         }
     },
     "homepage": "https://gofeatureflag.org/docs/relay_proxy",
